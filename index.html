@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>R_U_the_Impasta</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg">
+    <div class="bubbles">
+      <!-- bubble elements created in CSS/JS for animation -->
+      <div class="bubble b1"></div>
+      <div class="bubble b2"></div>
+      <div class="bubble b3"></div>
+      <div class="bubble b4"></div>
+      <div class="bubble b5"></div>
+      <div class="bubble b6"></div>
+    </div>
+  </div>
+
+  <main>
+    <div class="card" id="setupCard">
+      <h1>R_U_the_Impasta</h1>
+      <p class="subtitle">One player is the imposter. Can you find them?</p>
+
+      <label>Number of Players</label>
+      <input type="number" id="numPlayers" min="3" value="3" />
+
+      <label class="mt">Custom Words (Optional)</label>
+      <div class="custom-words">
+        <input type="text" id="wordInput" placeholder="Add a word..." />
+        <button id="addWordBtn">Add</button>
+      </div>
+      <small class="muted">Leave empty to use default words</small>
+      <ul id="wordList" class="word-list"></ul>
+
+      <button class="primary" id="startBtn">Start Game</button>
+    </div>
+  </main>
+
+  <!-- Modal for showing each player's view -->
+  <div id="roleModal" class="modal hidden">
+    <div class="roleCard">
+      <div class="roleHeader" id="roleHeader">Player 1</div>
+      <div class="roleIcon" id="roleIcon">👁️</div>
+      <div class="roleText" id="roleText">Your secret word is:</div>
+      <div class="secretWord" id="secretWord">laptop</div>
+
+      <div class="hint" id="roleHint">Remember this word and find the imposter</div>
+
+      <button class="primary" id="nextPlayerBtn">Next Player</button>
+    </div>
+  </div>
+
+  <!-- Pass device modal to insert a clear divider between players -->
+  <div id="passModal" class="modal hidden">
+    <div class="passCard">
+      <div class="passHeader">Pass the device to the next person</div>
+      <div class="passText">Make sure the next player is ready and can't see the previous screen.</div>
+      <button class="primary" id="passConfirmBtn">Show Role</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</script>
+
+  <footer class="site-footer">crafted by the engineering genius Ron Roy</footer>
+</body>
+</html>
